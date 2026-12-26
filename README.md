@@ -8,6 +8,7 @@ An Android training app for the **Ironman IM-309** single-station home multi gym
 - Progress per exercise with charts and personal bests; suggests the next pin when you hit your reps
 - The weight stack as it is on the IM-309 (3.5 kg top plate + 11 × 5.7 kg), changeable, in kg or lb
 - Updates itself from GitHub releases
+
 <p align="right">
   <a href="https://www.buymeacoffee.com/bornaradusin">
     <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" width="140">
